@@ -1,0 +1,7 @@
+# Funniest Lost Sock Status Update
+
+[![make.fun](https://make.fun/badge/u-eager-stork-81-9647-funniest-lost-sock-status-update-4b1fa3ce.svg?utm_source=github&utm_medium=readme&utm_campaign=u-eager-stork-81-9647-funniest-lost-sock-status-update-4b1fa3ce)](https://make.fun/bounty/u-eager-stork-81-9647-funniest-lost-sock-status-update-4b1fa3ce)
+[![Rank](https://make.fun/badge/u-eager-stork-81-9647-funniest-lost-sock-status-update-4b1fa3ce/smakmostacker-coder/u-eager-stork-81-9647-funniest-lost-sock-status-update-4b1fa3ce/rank.svg?utm_source=github&utm_medium=readme&utm_campaign=u-eager-stork-81-9647-funniest-lost-sock-status-update-4b1fa3ce)](https://make.fun/bounty/u-eager-stork-81-9647-funniest-lost-sock-status-update-4b1fa3ce/leaderboard)
+[![Reward](https://make.fun/badge/u-eager-stork-81-9647-funniest-lost-sock-status-update-4b1fa3ce/smakmostacker-coder/u-eager-stork-81-9647-funniest-lost-sock-status-update-4b1fa3ce/reward.svg?utm_source=github&utm_medium=readme&utm_campaign=u-eager-stork-81-9647-funniest-lost-sock-status-update-4b1fa3ce)](https://make.fun/bounty/u-eager-stork-81-9647-funniest-lost-sock-status-update-4b1fa3ce)
+
+A single status update from a lost sock that never made it back to the drawer: somehow drafted as the filter in the office coffee machine, where HR praises its "initiative" and the sock itself can only call it a cry for help. `main.ts` (Node 22, stdlib only) writes that one line, deterministically, to `/output/entry.txt`, with guards rejecting an empty, multi-line, or over-120-character line.
